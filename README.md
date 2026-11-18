@@ -12,6 +12,10 @@
 Anjali Vishwakarma, Lilia Chihki, Kiran Todkar, Mathieu Ouellet, Marc Germain. "Mitochondrial dysfunction alters early endosome trafficking via microtubule reorganization". *Life Science Alliance* 9(1): e202403020 (2025).
 DOI: <https://doi.org/10.26508/lsa.202403020>. Europe PMC: <https://europepmc.org/article/PMC/PMC12521748>.
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 Supplementary source-data workbook `LSA-2024-03020_SdataF1.1_F2_F3_F4_F5_F6_FS2_FS3_FS4_FS5.xlsx` (PMC Open Access), sheet "Supplemental Figure 2". The `.csv` named like this repository transcribes the whole sheet (rows 4-488, sheet row first; `.2` marks the second block, columns G:K).
@@ -200,7 +204,3 @@ cd rngdetect_replay_kit && python replay.py && octave --no-gui --quiet replay.m
 ```
 
 **Funding stated** (Acknowledgements). "This work was supported by grants from the Natural Sciences and Engineering Research Council of Canada and the Fondation de l’UQTR. K Todkar was a recipient of a Queen Elizabeth II Diamond Jubilee scholarship and a Fonds du Québec-Santé scholarship. L Chihki was a recipient of Fonds du Québec-Santé scholarships."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
